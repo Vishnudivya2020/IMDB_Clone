@@ -1,4 +1,4 @@
-import React from "react";
+// import React from "react";
 import Hero from "../components/Hero.tsx";
 import { Award, Clock, Star, TrendingUp } from "lucide-react";
 import { Link } from "react-router-dom";

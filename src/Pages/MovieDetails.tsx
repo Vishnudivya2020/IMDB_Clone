@@ -10,7 +10,7 @@ import {
   Share2,
   Star,
 } from "lucide-react";
-import React from "react";
+// import React from "react";
 import { Link, useParams } from "react-router-dom";
 
 const MovieDetails = () => {
